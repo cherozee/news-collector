@@ -1,15 +1,12 @@
 # Philippine News Collector Utility
 
-A local Python utility that fetches news articles published today from **Inquirer.net**, **Philstar.com**, and **The Manila Times**, filters them by word count and category, sanitizes unwanted advertising boilerplate, and produces an easily navigable, clean HTML reading digest.
+A local Python utility that fetches news articles published today from multiple Philippine publications, filters them by word count and category, sanitizes unwanted advertising boilerplate, and produces an easily navigable, clean HTML reading digest.
 
 ---
 
 ## Features
 
-- **Multi-Publication Collection**: Pulls RSS feeds and article contents across:
-  - *Philippine Daily Inquirer* (`inquirer.net`)
-  - *The Philippine Star* (`philstar.com`)
-  - *The Manila Times* (`manilatimes.net`)
+- **Multi-Publication Collection**: Pulls RSS feeds and articles across multiple Philippine publications.
 - **Strict Today Filter**: Filters articles published on the current calendar day in the **Philippine timezone** (`Asia/Manila`, UTC+8).
 - **Minimum Word Count**: Strictly excludes articles shorter than 300 words.
 - **Quota & Ranking Rules (25 Articles Total)**:
